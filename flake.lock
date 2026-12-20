@@ -19,11 +19,11 @@
     "completions": {
       "flake": false,
       "locked": {
-        "lastModified": 1796773764,
-        "narHash": "sha256-SPQWghPOBbSpKEJmN3SdusgWrckw1bJlmfPBww1vHl0=",
+        "lastModified": 1797240589,
+        "narHash": "sha256-A3Un7rG7bgui/RO+JLfeYudClXFvp/vI22lPWEk7GYU=",
         "owner": "zsh-users",
         "repo": "zsh-completions",
-        "rev": "cd09686037aaaaf5fa13f820d69461f98fa7b6fe",
+        "rev": "496e684ffa1bc6bb7f89aada79943a40f10b2a00",
         "type": "github"
       },
       "original": {
